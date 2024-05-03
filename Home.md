@@ -4,14 +4,6 @@ Welcome to the iahuang wiki!
 > bruh
 > ```
 
-> bruh fdlskjdsflk
-sfdlkjdfslkjsfdkljsd
+fsdsdfsdf
 
-> fsdfsd
-> fsdfds
-
--  fdslkfds
-    - fsldkjsdflk
-> fdsdfsdsf
-- dsflksdfdlsk
-- fdsfds
+>> fdsdfsdfs
