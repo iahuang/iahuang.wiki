@@ -1,1 +1,1 @@
-*[bo*o](google.com)
+__[bo__ o](google.com)
