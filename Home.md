@@ -1,1 +1,1 @@
-_bruh bruh * bruh_d
+_bruh bruh * bruh_.
