@@ -1,1 +1,1 @@
-_i like [goo](google.com) cheese_
+[everyone around me is _goo_ gaa gaa](google.com)
