@@ -1,1 +1,1 @@
-_bruh [bo_ o](google.com)
+_bruh bruh * bruh_
