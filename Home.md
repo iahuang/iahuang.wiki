@@ -1,1 +1,1 @@
-_bruh *bruh* bruh_.
+_i like [goo](google.com) cheese_
